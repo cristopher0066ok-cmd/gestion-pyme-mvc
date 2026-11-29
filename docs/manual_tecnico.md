@@ -77,7 +77,8 @@ Los `;` dentro de un texto se reemplazan por `,` al guardar.
 | Pendiente: proveedor existente, monto o cantidad positivos | `Pendiente`, `ModeloPYME::registrarPendiente` |
 | Promoción entre precio de compra y precio normal, solo activos | `Producto::asignarPromocion` |
 
-## 6. Supuestos asumidos (confirmar con el Product Owner)
+## 6. Supuestos asumidos (pendientes de confirmación del Product Owner)
+Estado al 29-nov-2026: la coordinación adoptó estos supuestos para poder cerrar el proyecto; el Product Owner puede cambiarlos antes de la entrega.
 - *Acumulado* del cierre mensual = saldo final de caja + saldo final de banco.
 - El cierre mensual resta solo los pagos de RF-14 saldados dentro del mes (no las compras por factura, tal como indica el enunciado).
 - «Próximos N días» de caducidad incluye hoy y excluye los ya caducados. N se ingresa al consultar.
