@@ -20,3 +20,35 @@ Declaración: el código y la documentación de este paquete se elaboraron con a
 
 
 Nota: el aporte de cada integrante se completa solo con lo que realmente hizo. La evidencia son sus commits en `dev/<nombre>` o enlaces a sus archivos.
+
+## Coevaluación breve
+
+Escala de 0 a 5 por criterio (5 = conducta consistente y respaldada por evidencias; 3 = generalmente adecuada; 1 = evidencia escasa; 0 = sin evidencia).
+Criterios tomados de la rúbrica de habilidades blandas del enunciado (sección 11). Cada evaluador califica solo con lo que pudo observar y escribe un comentario breve y verificable.
+
+### Evaluación del coordinador (Cristopher Quisilema), con fecha 29-nov-2026
+
+| Evaluado | Colaboración y respeto (0-5) | Responsabilidad y cumplimiento (0-5) | Comunicación y documentación (0-5) | Comentario (hecho verificable) |
+|---|---|---|---|---|
+| Cristopher Quisilema | 5 | 5 | 4 | Creó la base común, las ramas, la guía de GitHub y los archivos de tareas; integró todo en main el 28-nov |
+| Mateo Moya | 5 | 5 | 5 | Recibió su archivo de tareas el 21-nov; sin commits en dev/mateo al 29-nov |
+| Martin Manguia | 5 | 5 | 3 | Recibió su archivo de tareas el 21-nov; sin commits en dev/martin al 29-nov |
+| Sebastián Manrique | 5 | 2 | 2 | Recibió su archivo de tareas el 21-nov; sin commits en dev/sebastian al 29-nov |
+| Jhon Viturco | 5 | 2 | 2 | Recibió su archivo de tareas el 21-nov; sin commits en dev/jhon al 29-nov |
+| Luis Rios | 5 | 2 | 2 | Recibió su archivo de tareas el 21-nov; sin commits en dev/luis al 29-nov |
+| Daniel Limaico | 5 | 2 | 2 | Recibió su archivo de tareas el 21-nov; sin commits en dev/limaico al 29-nov |
+| Ariel Pérez | 5 | 4 | 5 | Redactó la documentación de Sprint 1 en Drive y subió las fotos de facturas; sin commits en dev/ariel; decisiones de Product Owner pendientes al 29-nov |
+
+### Evaluaciones de los demás integrantes
+
+Cada integrante puede agregar aquí, o en su rama `dev/<nombre>`, su propia evaluación de los otros siete y su autoevaluación con la misma escala. Si algún integrante no la entrega, el coordinador deja constancia de que se le solicitó el 29-nov-2026 y no respondió.
+
+| Evaluador | Entregó (sí/no) | Dónde está |
+|---|---|---|
+| Mateo Moya | | |
+| Martin Manguia | | |
+| Sebastián Manrique | | |
+| Jhon Viturco | | |
+| Luis Rios | | |
+| Daniel Limaico | | |
+| Ariel Pérez | | |

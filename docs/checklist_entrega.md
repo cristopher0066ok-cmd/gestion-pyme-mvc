@@ -9,7 +9,7 @@
 | ☑ | Persistencia verificada en una ejecución nueva | Verificado | `docs/evidencias/11_…` y `prueba_persistencia` |
 | ☑ | Manual técnico y manual de usuario incluidos | Redactados | `docs/manual_*.md` |
 | ☑ | Evidencias y presentación incluidas | Evidencias de consola en `docs/evidencias/`; presentación de 10 diapositivas hecha (exportar a PDF o PPTX desde Claude) | Coordinación |
-| ☐ | Roles y contribuciones de los ocho estudiantes documentados | Plantilla lista; **cada integrante debe completar su fila** | `docs/contribuciones.md` |
+| ☐ | Roles, contribuciones y coevaluación de los ocho estudiantes documentados | Tabla y coevaluación listas; **cada integrante completa su fila y su evaluación** | `docs/contribuciones.md` |
 | ☐ | Anexo de IA generativa incluido | Redactado; completar «Cambios hechos por el equipo» | `docs/anexo_ia.md` |
 | ☐ | Paquete final probado en copia limpia y listo para el 30-nov | Hacer el 29-nov | `git clone` en otra carpeta → `make` → `make pruebas` → `make demo && make run` |
 
